@@ -4,6 +4,9 @@ Advent of code solutions
 # Progress #
 
 <!--- advent_readme_stars table --->
+
+<!--- advent_readme_stars table --->
+
 ## 2025 Results
 
 | Day | Part 1 | Part 2 |
@@ -17,9 +20,8 @@ Advent of code solutions
 | [Day 7](https://adventofcode.com/2025/day/7) | ⭐ | ⭐ |
 | [Day 8](https://adventofcode.com/2025/day/8) | ⭐ | ⭐ |
 | [Day 9](https://adventofcode.com/2025/day/9) | ⭐ |   |
-<!--- advent_readme_stars table --->
 
-## 2024 Results
+## 2024 Results (CPP)
 
 | Day | Part 1 | Part 2 |
 | :---: | :---: | :---: |
@@ -37,7 +39,7 @@ Advent of code solutions
 | [Day 12](https://adventofcode.com/2024/day/12) | ⭐ | ⭐ |
 | [Day 13](https://adventofcode.com/2024/day/13) | ⭐ |   |
 
-## 2023 Results
+## 2023 Results (Rust)
 
 | Day | Part 1 | Part 2 |
 | :---: | :---: | :---: |
