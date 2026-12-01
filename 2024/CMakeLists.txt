@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(AdventOfCode-2022)
+project(AdventOfCode-2026)
 
 MACRO(SUBDIRLIST result curdir)
   FILE(GLOB children RELATIVE ${curdir} ${curdir}/*)
